@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mysql-config
+data:
+  MYSQL_ROOT_PASSWORD: "rootpass"
+  MYSQL_DATABASE: "hellodb"
+  MYSQL_USER: "appuser"
+  MYSQL_PASSWORD: "apppass"
